@@ -1,0 +1,323 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+header {
+  background: #2c3e50;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+}
+
+header h1 {
+  font-size: 24px;
+}
+
+nav {
+  background: #34495e;
+  position: fixed;
+  top: 64px;
+  left: 0;
+  right: 0;
+  z-index: 99;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  color: #333;
+}
+
+nav ul li {
+  margin: 5px 0;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  display: block;
+  padding: 10px;
+  background: #34495e;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+nav ul li a:hover {
+  background: #4a6278;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  margin-top: 180px;
+  min-height: calc(100vh - 230px);
+}
+
+main {
+  flex: 1;
+  padding: 20px;
+  background: #ecf0f1;
+}
+
+main h2 {
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+main p {
+  margin-bottom: 15px;
+  text-align: justify;
+}
+
+main ul {
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+
+aside {
+  background: #bdc3c7;
+  padding: 20px;
+}
+
+aside h3 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+aside ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+aside ul li {
+  padding: 8px 0;
+  border-bottom: 1px solid #95a5a6;
+}
+
+aside ul li a {
+  color: #2c3e50;
+  text-decoration: none;
+}
+
+aside ul li a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  background: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+
+@media (min-width: 400px) {
+
+  nav ul {
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  nav ul li {
+    margin: 0;
+  }
+
+ 
+  .container {
+    margin-top: 120px;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    flex-direction: row;
+    margin-top: 120px;
+  }
+
+  main {
+    flex: 1;
+    order: 1;
+  }
+
+  aside {
+    width: 300px;
+    order: 2;
+  }
+}
+ зроби навкруги кнопок сірий колір та темно сіру рамкуShow morecss
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+header {
+  background: #2c3e50;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+}
+
+header h1 {
+  font-size: 24px;
+}
+
+nav {
+  background: #34495e;
+  position: fixed;
+  top: 64px;
+  left: 0;
+  right: 0;
+  z-index: 99;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  color: #333;
+}
+
+nav ul li {
+  margin: 5px 0;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  display: block;
+  padding: 10px;
+  background: #95a5a6;
+  border: 2px solid #2c3e50;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+nav ul li a:hover {
+  background: #7f8c8d; 
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  margin-top: 180px;
+  min-height: calc(100vh - 230px);
+}
+
+main {
+  flex: 1;
+  padding: 20px;
+  background: #ecf0f1;
+}
+
+main h2 {
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+main p {
+  margin-bottom: 15px;
+  text-align: justify;
+}
+
+main ul {
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+
+aside {
+  background: #bdc3c7;
+  padding: 20px;
+}
+
+aside h3 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+aside ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+aside ul li {
+  padding: 8px 0;
+  border-bottom: 1px solid #95a5a6;
+}
+
+aside ul li a {
+  color: #2c3e50;
+  text-decoration: none;
+}
+
+aside ul li a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  background: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+@media (min-width: 400px) {
+  nav ul {
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  nav ul li {
+    margin: 0;
+  }
+
+  .container {
+    margin-top: 120px;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    flex-direction: row;
+    margin-top: 120px;
+  }
+
+  main {
+    flex: 1;
+    order: 1;
+  }
+
+  aside {
+    width: 300px;
+    order: 2;
+  }
+}
